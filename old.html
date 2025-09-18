@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chess Board</title>
+  <style>
+    .chess-board {
+      width: 800px;
+      height: 800px;
+      border: 1px solid #000;
+      display: flex;
+      flex-direction: column;
+    }
+    .row {
+      display: flex;
+    }
+    .square {
+      width: 100px;
+      height: 100px;
+    }
+    .black {
+      background-color: #769656;
+    }
+    .white {
+      background-color: #eeeed2;
+    }
+    .piece {
+      font-size: 40px;
+      text-align: center;
+      line-height: 100px;
+    }
+    .black-rook::before {
+      content: "\265C";
+    }
+    .black-knight::before {
+      content: "\265E";
+    }
+    .black-bishop::before {
+      content: "\265D";
+    }
+    .black-queen::before {
+      content: "\265B";
+    }
+    .black-king::before {
+      content: "\265A";
+    }
+    .black-pawn::before {
+      content: "\265F";
+    }
+    .white-rook::before {
+      content: "\2656";
+    }
+    .white-knight::before {
+      content: "\2658";
+    }
+    .white-bishop::before {
+      content: "\2657";
+    }
+    .white-queen::before {
+      content: "\2655";
+    }
+    .white-king::before {
+      content: "\2654";
+    }
+    .white-pawn::before {
+      content: "\2659";
+    }
+  </style>
+</head>
+<body>
+  <div class="chess-board">
+    <div class="row">
+      <div class="square black"><div class="piece black-rook"></div></div>
+      <div class="square white"><div class="piece black-knight"></div></div>
+      <div class="square black"><div class="piece black-bishop"></div></div>
+      <div class="square white"><div class="piece black-queen"></div></div>
+      <div class="square black"><div class="piece black-king"></div></div>
+      <div class="square white"><div class="piece black-bishop"></div></div>
+      <div class="square black"><div class="piece black-knight"></div></div>
+      <div class="square white"><div class="piece black-rook"></div></div>
+    </div>
+    <div class="row">
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+    </div>
+    <div class="row">
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+    </div>
+    <div class="row">
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+    </div>
+    <div class="row">
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+    </div>
+    <div class="row">
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+      <div class="square white"></div>
+      <div class="square black"></div>
+    </div>
+    <div class="row">
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+      <div class="square black"><div class="piece black-pawn"></div></div>
+      <div class="square white"><div class="piece black-pawn"></div></div>
+    </div>
+    <div class="row">
+      <div class="square white"><div class="piece black-rook"></div></div>
+      <div class="square black"><div class="piece black-knight"></div></div>
+      <div class="square white"><div class="piece black-bishop"></div></div>
+      <div class="square black"><div class="piece black-queen"></div></div>
+      <div class="square white"><div class="piece black-king"></div></div>
+      <div class="square black"><div class="piece black-bishop"></div></div>
+      <div class="square white"><div class="piece black-knight"></div></div>
+      <div class="square black"><div class="piece black-rook"></div></div>
+    </div>

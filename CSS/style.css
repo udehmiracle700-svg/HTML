@@ -1,0 +1,137 @@
+h1 {
+    color: blue;
+}
+
+*{
+    background-color: lightcyan;
+}
+
+.Miracle{
+    height: 40%;
+    width: 20%;
+    background-color: blue; 
+}
+#Chibuike{
+    height: 20%;
+    width: 40%;
+    background-color: darkblue;
+}
+
+.Red{
+    color: white;
+    background-color: red;
+    font-size: 1em;
+    height: 40vh;
+    width: 20vw;
+}
+
+.Yellow{
+    color: white;
+    background-color: yellow;
+    font-size: 1em;
+    height: 40vh;
+    width: 20vw;   
+}
+
+.Blue{
+    color: white;
+    background-color: blue;
+    font-size: 1em;
+    height: 40vh;
+    width: 20vw;
+}
+
+.Black{
+    color: white;
+    background-color: black;
+    font-size: 1em;
+    height: 40vh;
+    width: 20vw;
+}
+
+.Parent{
+    background-color: blue;
+    height: 20em;
+    width: 40em;
+    margin: auto;
+    position: relative;
+}
+
+.Child{
+    background-color: white;
+    height: 5em;
+    width: 5em;
+
+    border-radius: 50%;
+    margin: auto;
+    align-content: center;
+}
+
+.Ebube{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+}
+
+.Ebube > img{
+    height: 5%;
+    width: 20%;
+    margin: auto;
+    border-radius: 50%;
+}
+button{
+    padding: 1%;
+    color: blue;
+    background-color: black;
+    margin-left: 3em;
+}
+
+.Box{
+    width: 100%;
+    height: 10vh;
+    background-color: lightblue;
+    border-radius: 2em;
+    position: sticky;
+    top: 0%;
+}
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.list > li{
+    text-decoration: none;
+    list-style: none;
+}
+
+.Parent2{
+    width: 50vh;
+    display: grid;
+    height: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2em;
+    height: 40vh;
+}
+.Box2{
+    height: 20vh;
+    width: 10vw;
+    background-color: red;
+}
+
+.Parent3{
+    width: 50vh;
+    display: grid;
+    height: 100%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 2em;
+    height: 40vh;
+}
+.Plate{
+    height: 10vh;
+    width: 5vw;
+    background-color: blue;
+    text-align: center;
+    border-color: black;
+}
+    
